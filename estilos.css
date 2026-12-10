@@ -1,0 +1,413 @@
+
+  *{
+  box-sizing: border-box;
+  padding: 0;
+  margin: 0;
+}
+body{
+  color: #032761;
+  font-family: Trebuchet MS;
+  font-size: 16px;
+  line-height: 24px;
+  background-color: #fffdf8;
+}
+.ancho{
+  max-width: 1200px;
+  margin: auto;
+}
+.margen{
+  padding: 15px;
+}
+.centrar{
+  text-align: center;
+}
+.negritas{
+  font-weight: bold;
+}
+.inicio{
+  background-color: #bbddf5;
+  padding: 2px;
+}
+.contenedor_imagen_fondo_kinder{
+  border-bottom: 2px #032761 solid;
+}
+.logo_cabecera{
+  width: 28%;
+  display: inline-block;
+  vertical-align: middle;
+}
+.logo_cabecera img{
+  width: 70%;
+}
+.menu{
+  width: 68%;
+  display: inline-block;
+  vertical-align: middle;
+  text-align: right;
+}
+.menu a{
+  color: #163457;
+  text-decoration: none;
+  padding: 15px 28px;
+  background-color: transparent;
+}
+.menu a:hover{
+   color: #163457;
+  text-decoration: none;
+  padding: 15px 28px;
+  background-color: transparent;
+  border-bottom: 2px #f6c840 solid;
+  font-weight: bold;
+}
+.contenedor_img_central{
+  background-image: url(imagenes/portada-oscura.webp);
+  background-position: center;
+  background-repeat: no-repeat;
+  background-size: cover;
+  height: 500px;
+  color: white;
+  font-size: 22px;
+  padding: 140px 50px;
+  background-color: rgba(0, 0, 0, 0.65);
+}
+.contenedor_img_central h1{
+  color: white;
+  font-size: 80px;
+  line-height: 88px;
+}
+.mantequilla{
+  color: #f8e5a6;
+}
+.contenedor_quienesomos{
+  background-color: #edf6fb;
+}
+.contenedor_img_logo{
+  width: 43%;
+  display: inline-block;
+  vertical-align: middle;
+}
+.contenedor_img_logo img{
+  width: 99%;
+}
+.quienes_somos{
+  width: 55%;
+  display: inline-block;
+  vertical-align: middle;
+}
+.titulos,
+.subtitulos{
+  color: #284e76;
+  line-height: 1.2;
+}
+.titulos{
+  font-size: 34px;
+}
+.subtitulos{
+  font-size: 27px;
+  margin-bottom: 6px;
+}
+.subtitulo_azul{
+  padding: 10px 0;
+}
+.linea{
+  width: 150px;
+  background-color: #f6c840;
+  padding: 2px;
+  border: 0;
+  margin-bottom: 10px;
+}
+
+.contenedor_crear{
+  width: 32%;
+  display: inline-block;
+  vertical-align: middle;
+  margin-left: 0;
+}
+.contenedor_crear img{
+  width: 100%;
+  border-bottom: 5px  #57b9eb solid;
+}
+.contenedor_aprender{
+width: 32%;
+  display: inline-block;
+  vertical-align: middle;
+  margin-left: 0.5%;
+
+}
+.contenedor_aprender img{
+  width: 100%;
+    border-bottom: 5px #bbddf5 solid;
+}
+.contenedor_compartir{
+width: 32%;
+  display: inline-block;
+  vertical-align: middle;
+  margin-left: 0.5%;
+}
+.contenedor_compartir img{
+  width: 100%;
+  border-bottom: 5px #f6c840 solid;
+}
+.subtitulo1{
+  padding: 6px 0 18px;
+} 
+h5{
+  padding-left: 0;
+}
+.contenedor_undiacon{
+  background-color: #fff4dd;
+}
+.undiacon{
+  width: 44%;
+  display: inline-block;
+  vertical-align: middle;
+  margin-left: 0;
+}
+.video{
+  width: 53%;
+  display: inline-block;
+  vertical-align: middle;
+  margin-left: 1%;
+  
+}
+iframe{
+  width: 100%;
+  height: 380px;
+  border-radius: 10px;
+}
+.visita{
+   width: 45%;
+  display: inline-block;
+  vertical-align: middle;
+  margin-left: 0;
+}
+.btn_contactanos{
+  background-color: #f8e5a6;
+  color: #163457;
+  text-decoration: none;
+  border-radius: 25px;
+  padding: 15px 45px;
+}
+.btn_contactanos:hover{
+  background-color: #f6c840;
+  color: #163457;
+  text-decoration: none;
+  border-radius: 25px;
+  padding: 15px 45px;
+}
+.contenedor_tabla{
+   width: 50%;
+  display: inline-block;
+  vertical-align: middle;
+  margin-left: 2%;
+}
+
+.tabla_cursos {
+  width: 100%;
+  border-spacing: 0;
+  border: 1px solid #cfdfec;
+  border-radius: 12px;
+  margin: auto;
+}
+
+.tabla_cursos th,
+.tabla_cursos td {
+  padding: 10px 14px;
+  border: 0;
+}
+
+.tabla_cursos th {
+  background-color: #f0f6fb;
+  color: #284e76;
+}
+
+.tabla_cursos td {
+  border-top: 1px solid #cfdfec;
+}
+.contenedor_loquedicen_familias{
+  background-color: #edf6fb;
+  padding: 28px;
+  border-radius: 15px;
+  margin: 24px auto;
+}
+.experiencias{
+  width: 49%;
+  display: inline-block;
+  vertical-align: top;
+  margin-right: 3%;
+}
+.img_comentarios{
+  width: 46%;
+  display: inline-block;
+  vertical-align: top;
+}
+.img_comentarios img{
+  display: block;
+  width: 100%;
+  height: auto;
+  border-radius: 15px;
+}
+.instalaciones{
+ width: 48%;
+  display: inline-block;
+  vertical-align: top;
+}
+.instalaciones img{
+  width: 100%;
+  height: 400px;
+}
+.instalaciones iframe{
+  width: 98%;
+  height: 665px;
+}
+.envia_comentario{
+   width: 48%;
+  display: inline-block;
+  vertical-align: top;
+  margin-left: 2%;
+}
+.contenedor_envianos_comentario{
+  background-color:  #edf6fb;
+}
+.elementos{
+  width: 96%;
+  padding: 12px 14px;
+  border: 1px solid #aac4d7;
+  margin-bottom: 16px;
+  font-family: "Trebuchet MS";
+}
+textarea{
+  resize: none;
+  height: 100px;
+}
+.enviar{
+   background-color: #f8e5a6;
+  color: #163457;
+  text-decoration: none;
+  border-radius: 25px;
+  padding: 15px 45px;
+  cursor: pointer;
+  border: 0px;
+}
+.enviar:hover{
+   background-color: #f6c840;
+  color: #163457;
+  text-decoration: none;
+  border-radius: 25px;
+  padding: 15px 45px;
+}
+.contenedor_pie{
+  background-color: #bbddf5;
+}
+.logo_pie{
+  width: 68%;
+  display: inline-block;
+  vertical-align: middle;
+}
+.logo_pie img{
+  width: 50%;
+}
+.texto_pie{
+   width: 30%;
+  display: inline-block;
+  vertical-align: middle;
+  text-align: right;
+}
+.inicio_ins h1{
+   color: #284e76;
+  font-size: 52px;
+  line-height: 60px;
+}
+.inicio_ins p{
+  margin-bottom: 16px;
+}
+.inicio_ins img{
+  width: 100%;
+}
+.patio{
+width: 48%;
+display: inline-block;
+vertical-align: middle;
+margin-left: 1%;
+}
+.patio img{
+width: 100%;
+}
+.arte{ 
+width: 48%;
+display: inline-block;
+vertical-align: middle;
+margin-left: 1%;
+}
+.arte img{
+width: 100%;
+}
+.img_lec{
+width: 52%;
+display: inline-block;
+vertical-align: middle;
+text-align: right;
+}
+.img_lec img{
+width: 85%;
+}
+.rincon{
+width: 38%;
+display: inline-block;
+vertical-align: middle;
+margin-left: 3%;
+}
+.elemento_maestros{
+  width: 32%;
+  display: inline-block;
+  vertical-align: top;
+  margin: 0 0.5% 18px;
+  padding: 12px;
+  text-align: center;
+  background-color: #fffdf8;
+  border: 1px solid #cfdfec;
+  border-radius: 15px;
+}
+.elemento_maestros img{
+  width: 90%;
+  height: 280px;
+  border-radius: 10px;
+}
+.comentarios{
+  background-color: #fffdf8;
+  border: 1px solid #cfdfec;
+  border-left: 3px solid #e5bc57;
+  border-radius: 12px;
+  padding: 13px 16px;
+  margin-top: 10px;
+}
+.comentarios h4{
+  color: #163457;
+  padding: 0;
+  margin-bottom: 4px;
+}
+.comentarios p{
+  color: #436289;
+}
+.experiencias_tit{
+  border-bottom: 2px solid #e5bc57;
+  padding-bottom: 12px;
+  margin-bottom: 14px;
+}
+.experiencias_tit p{
+  color: #436289;
+  margin-top: 6px;
+}
+.conoce_tus_maestros{
+  background-color: #edf6fb;
+  padding: 22px;
+  border-radius: 5px;
+  margin-bottom: 20px;
+}
+.conocenos{
+  color: #163457;
+  font-size: 22px;
+}
+.conocenos:hover{
+  color: #386e92;
+}
